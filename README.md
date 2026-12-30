@@ -6,6 +6,8 @@ This repository contains the evaluation code and material for the IGARSS 2027 ma
 
 ## Results
 
+[Additional ExG, ExGR and standalone VARI experiments](predictions/rgb_extension/README.md) include stitched plant maps, E2 and E3 zones, and a reproducibility check. These local runs are reported separately because the reconstructed ExG and ExGR counts differ from the DGX archive.
+
 The 31 completed runs include 30 neural runs and one deterministic index baseline. The strict map table uses the 25 runs evaluated against the original crown outlines. Precision, recall and F1 are percentages. F1 is the mean ± sample standard deviation over three seeds for the neural models. Confidence intervals use 2,000 resamples of 20 × 20 m spatial blocks.
 
 | Model | P ↑ | R ↑ | Strict F1 ↑ | 95% CI for F1 | FP/ha ↓ |
