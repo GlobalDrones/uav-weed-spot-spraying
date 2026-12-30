@@ -108,6 +108,11 @@ polygons = [
 predict = [
     { name = "ultralytics" },
 ]
+rgb = [
+    { name = "opencv-python" },
+    { name = "pyproj", version = "3.7.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "pyproj", version = "3.8.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+]
 
 [package.dev-dependencies]
 dev = [
@@ -119,11 +124,13 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "numpy", specifier = ">=2.4.6" },
+    { name = "opencv-python", marker = "extra == 'rgb'", specifier = ">=4.10" },
     { name = "pyproj", marker = "extra == 'polygons'", specifier = ">=3.7.0" },
+    { name = "pyproj", marker = "extra == 'rgb'", specifier = ">=3.7.0" },
     { name = "shapely", specifier = ">=2.2.0" },
     { name = "ultralytics", marker = "extra == 'predict'", specifier = ">=8.4.155" },
 ]
-provides-extras = ["predict", "polygons"]
+provides-extras = ["rgb", "predict", "polygons"]
 
 [package.metadata.requires-dev]
 dev = [

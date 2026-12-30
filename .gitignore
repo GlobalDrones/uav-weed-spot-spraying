@@ -2,6 +2,11 @@
 local/
 *.tif
 *.tiff
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
 
 # Python and tooling
 __pycache__/

@@ -98,7 +98,7 @@ uv run castor-eval mrr --spot-dir ../spot_spraying_polygons --zone-layers @zones
 | [src/castor_eval](src/castor_eval) | Plant matching, bootstrap, zone scoring and the CLI |
 | [dataset](dataset/README.md), [predictions](predictions/README.md) | Earlier exports, with their original test protocol |
 
-The DGX archive and the source imagery are kept in the training workspace. The [archived evaluation and commands](https://github.com/alissonpef/uav-weed-spot-spraying/tree/63ec3e2046169423f967ae414845b8ef73cdefb1) reproduce the older whole-orthomosaic and larger-grid results with their original weights, evaluation areas, exclusion rules and margins. Whole-field coverage and throughput are outside the current experiment.
+The DGX archive and the source imagery are kept in the training workspace. The [archived evaluation and commands](https://github.com/GlobalDrones/uav-weed-spot-spraying/tree/63ec3e2046169423f967ae414845b8ef73cdefb1) reproduce the older whole-orthomosaic and larger-grid results with their original weights, evaluation areas, exclusion rules and margins. Whole-field coverage and throughput are outside the current experiment.
 
 ## Contributing
 
@@ -141,7 +141,7 @@ All content in this repository (source code, dataset (`dataset/`), predictions (
 - LinkedIn: [linkedin.com/in/alisson-pereira-ferreira](https://www.linkedin.com/in/alisson-pereira-ferreira/)
 - GitHub: [@alissonpef](https://github.com/alissonpef)
 
-Repository: [https://github.com/alissonpef/uav-weed-spot-spraying](https://github.com/alissonpef/uav-weed-spot-spraying)
+Repository: [https://github.com/GlobalDrones/uav-weed-spot-spraying](https://github.com/GlobalDrones/uav-weed-spot-spraying)
 
 ---
 

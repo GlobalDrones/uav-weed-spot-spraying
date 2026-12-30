@@ -12,10 +12,14 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/alissonpef/uav-weed-spot-spraying"
-Issues = "https://github.com/alissonpef/uav-weed-spot-spraying/issues"
+Repository = "https://github.com/GlobalDrones/uav-weed-spot-spraying"
+Issues = "https://github.com/GlobalDrones/uav-weed-spot-spraying/issues"
 
 [project.optional-dependencies]
+rgb = [
+    "opencv-python>=4.10",
+    "pyproj>=3.7.0",
+]
 predict = [
     "ultralytics>=8.4.155",
 ]
